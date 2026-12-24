@@ -1,76 +1,68 @@
-# 👋 Hey there, I'm Muhammed Zain K P
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+  <img alt="Muhammed Zain K P — computer science student exploring blockchain and Web3" src="./assets/profile-light.svg" width="100%">
+</picture>
 
-🚀 **CSE (IoT) Student | Web3 Enthusiast | Developer**
+I'm a Computer Science and Engineering student at Yenepoya Institute of Technology, Mangaluru. I'm interested in how decentralized systems handle identity, ownership and access.
 
-I enjoy exploring new technologies and building projects in **Blockchain, Web3, AI, and software development**.
+[Portfolio](https://zainkp.github.io/) · [LinkedIn](https://www.linkedin.com/in/muhammed-zain-k-p) · [Email](mailto:zainkp777@gmail.com)
 
----
+## Selected work
 
-## 🌟 About Me
+<a href="https://github.com/zainkp/Aevum">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/aevum-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/aevum-light.svg">
+    <img alt="Aevum: local MVP recovery flow" src="./assets/aevum-light.svg" width="100%">
+  </picture>
+</a>
 
-- 🎓 B.E. Computer Science and Engineering (IoT) student
-- 🤖 Previously worked as an AI/ML Intern
-- 🔗 Interested in Blockchain, Web3, and decentralized applications
-- 💻 Building projects and continuously learning new technologies
+Aevum helps people prepare selected digital assets for a designated beneficiary. Files are encrypted in the browser, stored as ciphertext on IPFS, and made recoverable only after a confirmed on-chain claim and release-service verification.
 
----
+Our academic team demonstrated owner encryption and beneficiary recovery on a local Hardhat network. A public-network deployment remains future work.
 
-## 🛠️ Tech Stack
+`Solidity` `Hardhat` `TypeScript` `React` `Supabase` `IPFS` `Web Crypto`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+[Repository](https://github.com/zainkp/Aevum) · [Architecture](https://github.com/zainkp/Aevum#architecture) · [Verified local demo](https://github.com/zainkp/Aevum/blob/main/docs/beneficiary-key-release.md#verified-live-local-recovery-results-2026-12-23)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,firebase,flask,git,github,vscode"/>
-</p>
+### [VOUCH](https://github.com/zainkp/VOUCH)
+*Team hackathon · Professional identity*
 
----
+A portable professional passport for skilled workers. I worked on the worker directory, passport onboarding and a typed API integration connecting React to FastAPI. [Merged integration PR](https://github.com/zainkp/VOUCH/pull/2)
 
-## 🚀 Featured Projects
+`React` `TypeScript` `Firebase` `FastAPI integration`
 
-- 🔗 **[VOUCH](https://github.com/zainkp/VOUCH)** — Professional identity platform for skilled workers.
-- 🧠 **[ClearMind](https://github.com/zainkp/clearmind)** — AI-focused application for neurodivergent students.
-- 🛋️ **[LuxeNest](https://github.com/zainkp/LuxeNest)** — Modern and interactive furniture website.
-- 📝 **[Flask Notes App](https://github.com/zainkp/flask-notes-app)** — Simple notes application built with Flask.
+### [ClearMind](https://github.com/zainkp/clearmind)
+*Team hackathon · Accessibility*
 
----
+A study companion for neurodivergent students. I extended its focus timer with custom session lengths, an animated SVG countdown and a completion cue. [Focus-mode contribution](https://github.com/zainkp/clearmind/commit/75897c660ab20774d5a2b83ab156ffc504dec206)
 
-## 📊 GitHub Stats
+`React` `TypeScript` `Tailwind CSS`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zainkp&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zainkp&theme=tokyonight" alt="GitHub Streak"/>
-</p>
+### [LuxeNest](https://github.com/zainkp/LuxeNest)
+*Personal project · Web development*
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zainkp&layout=compact&theme=tokyonight" alt="Most Used Languages"/>
-</p>
+A furniture storefront with an interactive product catalog, light/dark themes and responsive motion.
 
----
+`React` `Vite` `Framer Motion`
 
-## 📫 Connect with Me
+### Other work
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammed-zain-k-p">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:zainkp777@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+- [DRILLPROOF](https://zainkp.github.io/) · Team hackathon project for documenting institutional emergency readiness.
+- [CNN Image Classification](https://github.com/zainkp/cnn-image-classification) · Controlled CIFAR-10 experiments during my iNeuBytes AI internship.
+- [Flask Notes App](https://github.com/zainkp/flask-notes-app) · Database-backed notes and AI summarization experimentation.
+- [Harmful Content Propagation Detector](https://zainkp.github.io/) · Team automation project using n8n to identify rapidly spreading topics and trigger alerts.
 
----
+## Tools and interests
 
-✨ *"Stay curious. Keep building. Never stop learning."*
+**Currently learning:** Solidity, Ethereum, smart contract development and applied cryptography.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/zainkp/zainkp/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
-</div>
+**Building with:** TypeScript, JavaScript, React, Vite, Tailwind CSS, Supabase, Firebase, Python and Flask.
+
+**Academic and project experience:** C, Java, MySQL, TensorFlow, Git and n8n.
+
+I learn best when an idea becomes something I can test. Open to blockchain and web development internships, open-source contributions and project collaborations.
+
+[Explore GitHub activity](https://github.com/zainkp?tab=overview#contribution-graph) · [More on my portfolio](https://zainkp.github.io/)
+
